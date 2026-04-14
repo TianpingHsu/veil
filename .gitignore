@@ -1,0 +1,95 @@
+# Xcode
+#
+# gitignore contributors: remember to update Global/Xcode.gitignore, Objective-C.gitignore & Swift.gitignore
+
+## User settings
+xcuserdata/
+
+## Compatibility with Xcode 8 and earlier (Objective-C or Swift)
+*.xcscmblueprint
+*.xccheckout
+
+## Compatibility with Xcode 3 and earlier (Objective-C)
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.pbxuser
+!default.pbxuser
+*.su3
+!default.su3
+
+## Build products
+build/
+DerivedData/
+
+## Obj-C/Swift specific
+*.h.bak
+*.m.bak
+*.swift.bak
+
+## Playgrounds
+timeline.xctimeline
+playground.xcplayground
+
+## Swift Package Manager
+#
+# Add this line if you want to avoid checking in source code from SPM dependencies.
+# Packages/
+# Package.pins
+# Package.resolved
+# *.xcodeproj
+#
+# Xcode automatically generates this directory with a hierarchical structure
+# similar to how the source files are laid out. You can choose to not ignore
+# this directory if you want to share configurations across team members.
+.swiftpm/
+
+## CocoaPods
+# We recommend against adding the Pods directory to your .gitignore. However
+# you should think twice before adding it if your repo is public. However, it is
+# essential to adding the Pods directory if you are using private repos.
+# Pods/
+# *~
+# *.xcworkspace
+# !default.xcworkspace
+
+## Carthage
+# Add this line if you want to avoid checking in source code from Carthage dependencies.
+# Carthage/Checkouts
+
+## Accio dependency management
+Dependencies/
+.accio/
+
+## fastlane
+#
+# It is recommended to not store the screenshots in the git repo. Instead, use fastlane
+# to re-generate the screenshots whenever they are needed.
+# For more information about the recommended setup visit:
+# https://docs.fastlane.tools/best-practices/source-control/#source-control
+
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+## Code Injection
+# After new Xcode versions, a folder named "Code Injection" may be created.
+# This folder will be ignored on macOS by default (Apple), but if it is created on
+# Windows, it should be ignored.
+Code Injection/
+
+## Other
+*.orig
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+*.bzr
+*.rbc
+*.pyc
+.DS_Store
